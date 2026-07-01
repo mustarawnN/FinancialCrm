@@ -32,7 +32,7 @@ Fatura bilgilerini güncelleyerek kontrol edebilirler.
 
 **📚 Entity Framework:** Veritabanı işlemleri için hızlı ve güvenli bir çözüm sağlayan Entity Framework kullanılmıştır.
 
-**🖥️ C# & Windows Forms:** Uygulama, C# diliyle geliştirilmiş ve Windows Forms üzerinde tasarlanmıştır.
+**🖥️ C# & Windows Forms:** Uygulama, C# diliyle geliştirilmiş ve Windows Forms üzerinde tasarlanmıştır.....
 
 **🚀🚀 TASARIM GÖRSELLERİM 🚀🚀**
 
